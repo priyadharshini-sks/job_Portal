@@ -1,0 +1,21 @@
+Title,Company,Location,Type,Salary,Description
+Software Engineer,Google,Mountain View,Full-time,$140000,Develop scalable systems and infrastructure.
+Data Analyst,Facebook,Menlo Park,Full-time,$120000,Analyze data to provide insights to business teams.
+Product Manager,Amazon,Seattle,Full-time,$135000,Manage product lifecycles and customer requirements.
+UX Designer,Apple,Cupertino,Full-time,$125000,Design and test user interfaces for web and mobile apps.
+DevOps Engineer,Microsoft,Redmond,Full-time,$130000,Maintain CI/CD pipelines and cloud infrastructure.
+Frontend Developer,Netflix,Los Gatos,Remote,$110000,Implement UI features in React and JavaScript.
+Backend Developer,Twitter,San Francisco,Remote,$115000,Build APIs and handle backend services in Python.
+Marketing Specialist,LinkedIn,Sunnyvale,Part-time,$60000,Develop content strategies and manage campaigns.
+IT Support Technician,Dell,Austin,Full-time,$75000,Provide technical support and resolve hardware issues.
+Machine Learning Engineer,NVIDIA,Santa Clara,Full-time,$145000,Build machine learning models for visual data.
+Cybersecurity Analyst,IBM,New York,Full-time,$100000,Monitor and secure IT systems against threats.
+Data Scientist,Airbnb,San Francisco,Full-time,$140000,Build predictive models and analyze trends.
+QA Tester,Spotify,Boston,Remote,$90000,Test new features and perform regression testing.
+Technical Writer,Intel,Portland,Part-time,$70000,Create technical documentation for internal tools.
+Cloud Engineer,Oracle,San Jose,Full-time,$125000,Design and deploy cloud-based infrastructure.
+HR Coordinator,Zoom,San Mateo,Full-time,$60000,Manage recruitment and onboarding processes.
+Systems Administrator,HP,Palo Alto,Full-time,$95000,Manage servers, networks, and internal systems.
+Mobile Developer,Snapchat,Los Angeles,Remote,$115000,Develop mobile apps in Flutter and Swift.
+AI Researcher,OpenAI,San Francisco,Full-time,$160000,Research and deploy advanced AI models.
+Business Analyst,Tesla,Fremont,Full-time,$105000,Work with teams to identify business opportunities.
